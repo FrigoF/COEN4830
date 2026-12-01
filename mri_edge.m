@@ -7,7 +7,7 @@
 
 % Read DICOM image file 
 dfile = "";
-dfile = 'e31s360i11.dcm';
+% dfile = 'e31s360i11.dcm';
 if(dfile == "")
     [fname, pname] = uigetfile('*.*', 'Select DICOM image File');
     dfile = strcat(pname, fname);
